@@ -1,0 +1,2 @@
+|SL.NO | List of electric components| List of mechanical components| Mechanism | Functionalities| Link | Name|
+|-------|----------------------|-------------------------------|-----------------|-----------------------|----------------------------|------------------|
