@@ -1,1 +1,0 @@
-Design a semiautomatic Rain sensing window. It should work for a longer period of time, and must be user friendly, and should notify when the window is closing or opening, should be able to work with power supply of 12-20 volts and should not exceed the dimensions of one cubic feet and must be in a weight range of 2-3kgs,and budget should not exceed 5000.
