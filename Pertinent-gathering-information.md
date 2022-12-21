@@ -1,7 +1,7 @@
 |SL.NO | List of electric components| List of mechanical components| Mechanism | Link| name         |
 |------|----------------------------|------------------------------|-----------|-----------------|------|
 |1| Rain sensor| Thermal sensor|              Linkage mechanism         |     https://youtu.be/Xv3F5ISOHJU   |  samarth uppin|
-|2|Battery|   Window, bushes               |   Hydraulic mechanism          |       https://youtu.be/MIwaS4qhD6w          | samarth uppin   |                               
+|2|Battery|   Foam sheet, Acrylic sheets               |   Hydraulic mechanism          |       https://youtu.be/MIwaS4qhD6w          | samarth uppin   |                               
 |3|      Buzzer    |  gripper, wheels, clamps              | works on Arduino and Bluetooth             |https://youtu.be/vkcDV-9KYcQ|  saakshi lokhande|                                        
 |4|       Arduino uno    |     Actuators            |      based on Arduino and is Bluetooth controlled            |    https://youtu.be/NDdrFIAWEwQ| shreya      joshi      |                      |                          |                       | 
 |5|        Wires ,dc motors    |   linear actuators               |    linear actuator mechanism           |       https://youtu.be/OOeVKGn1qqI          | jayant nandyal                         |                          |                         |  
