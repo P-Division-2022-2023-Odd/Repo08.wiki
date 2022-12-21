@@ -4,14 +4,14 @@
 
 DESIGN OBJECTIVES | WEIGHTS | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4
 -- | -- | -- | -- | -- | --
-SAFETY | 08 | + | - | Datum | -
-EASE OF USE | 09 | 0 | - | Datum | +
-PORTABILITY | 0 | 0 | - | Datum | -
-USE OF STANDARD PARTS | 07 | + | - | Datum | -
-COST | 06 | - | - | Datum | -
-SCORE(+) |   | 15 | 0 | 0 | 9
-SCORE(-) |   | -6 | -35 | 0| -21|
-TOTAL |   | 9 | -35 | 0 | -12
+SAFETY | 08 | -| - | - | datum
+EASE OF USE | 09 | 0 | - | + | datum
+PORTABILITY | 0 | 0 | - | - | datum
+USE OF STANDARD PARTS | 07 | + | - | - | datum
+COST | 06 | - | - | - | datum
+SCORE(+) |   | 15 | 0 | 9 | 0
+SCORE(-) |   | -6 | -35 | -21| 0|
+TOTAL |   | 9 | -35 | -12 | 0
 
 <!--EndFragment-->
 </body>
