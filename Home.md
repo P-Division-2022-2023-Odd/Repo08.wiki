@@ -20,8 +20,8 @@ areas by closing the windows automatically.
 
 ### Concept Design: Residential window
 
- A typical house window in the kingdom is made
-of an aluminum frame. The glass used is double
+ A typical house window is made
+of a frame. The glass used is double
 paned. Each frame has two windows, both of
 which are sliding.
  But for the purpose of ease, our design has fixed
