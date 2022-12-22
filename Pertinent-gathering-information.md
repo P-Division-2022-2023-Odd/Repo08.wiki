@@ -7,6 +7,12 @@ successfully for domestic purpose. This system can evaluate whether the water pa
 contracting with the window or not and sensing this it will close automatically to protect
 the interior of the house.
 Key Words : Mechatronics, Water sensing, Window, Rain water.
+
+![image](https://user-images.githubusercontent.com/119474058/209135277-6a42bb9b-9446-4d6b-95b9-068efb355b80.png)
+
+
+
+
 ## 1. INTRODUCTION
 Nowadays, so many advanced equipments are used to make life easier and comfortable. Those
 equipments are related with different engineering field (e.g. electrical, mechanical etc.) In order
