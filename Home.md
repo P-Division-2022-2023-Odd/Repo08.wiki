@@ -1,6 +1,11 @@
 Welcome to the Repo08 wiki!
 
 
+![image](https://user-images.githubusercontent.com/119474058/209135912-a6677372-9e05-4701-a004-c456771bab3e.png)
+
+
+
+
 # Introduction: Scope of project
 
  The window will be designed to be sensitive
