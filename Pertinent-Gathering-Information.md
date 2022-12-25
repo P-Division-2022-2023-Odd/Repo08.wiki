@@ -1,11 +1,13 @@
-# ABSTRACT
+# Abstract
 The aim of our project is to closing the window during the rain. Our project is working by the rack and pinion setup. Rain sensor is
 fixed in outside of the window and circuit is connected to the rack and pinion setup with motor which is connected with the
 window. During the rain, sensor sense the rain and it send the signal to the circuit then the motor runs and the window starts to
 close after the rain stops automatically the window gets open. At the time of running we can control the working of window
 (opening and closing) through switch. The main advantage of this product is no need of man power to run.
 ### KEYWORDS: Rack and pinion, Rain sensor, Motor, etc.,
-## INTRODUCTION
+
+## Introduction
+
 Now a day, the usage of vehicles especially buses for transporting is increases day by day. During the rainy
 season the door and as well as the windows are not closes immediately. Due to the absence of the human being.
 Usually passengers will try to close windows when it rains outside. But it cannot be done easily.it may be stuck
@@ -134,7 +136,7 @@ window).
 The designed Automatic window model will be highly useful to buildings which are all in cities especially
 multinational companies of any fields such as IT, Mechanical Core.
 
-## REFERENCES
+## References
 1. Gear nomenclature, definition of Terms with symbols. American Gear Manufacturers association.
 2. Rack and pinion variable ratio steering gear. Google patent search. Retrived
 3. Automax SuperNova Series Pneumatic, Rack & pinion.Flowserve Corporation.
