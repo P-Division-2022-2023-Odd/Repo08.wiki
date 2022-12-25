@@ -43,9 +43,25 @@ COST | -| Very expensive compared to datum
 
 ## Selected design
 
+### 2.4 SUBSYSTEMS IDENTIFIED
+1.Intimating unit
+
+2.Sensing unit
+              
+3.Opening/closing unit
+
+4.Indicating unit
+
+
+
 ## Functional clustering 
 
 ![Function clustering](https://user-images.githubusercontent.com/119474058/209125922-1eb1d604-ba66-4dba-9ed6-6d6d5fb03537.png)
+
+# Product Architecture
+
+## Interaction between subsystems
+
 
 
 
