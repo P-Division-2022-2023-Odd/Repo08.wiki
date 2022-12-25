@@ -122,7 +122,7 @@ torque and the magnetic field is produced by an electromagnet arrangement called
 Based on available information of automatic window opening and closing different advantages and
 disadvantages can be summarized as follows:
 
-###Advantages:
+### Advantages:
 1.The main advantages of automatic window opening and closing are their low cost and high
 effectiveness.
 
@@ -135,7 +135,7 @@ application.
 
 5.Less expensive to install and operate and can be easily made and maintained.
 
-###Disadvantages:
+### Disadvantages:
 
 1.Sensor may get damage due to some natural affects like high speed flow of air in the atmosphere.
 
