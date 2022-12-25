@@ -1,0 +1,9 @@
+|SI NO| TEAM NAME|ROLL NUMBER|BRANCH|
+|-------|-------------|--------------|-----------|
+|1|ADARSH HIREGOUDAR |(1645)| CS(AI)
+|2|JAYANT NANDYAL  |   (1664)|CS(AI)
+|3|SAAKSHI LOKHANDE |  (1637)|CS(AI)
+|4|SHREYA JOSHI |      (1635)|EC
+|5|SAMARTH UPPIN |     (1643)|CS(AI)
+
+
