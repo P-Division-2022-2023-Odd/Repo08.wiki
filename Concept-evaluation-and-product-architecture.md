@@ -47,3 +47,49 @@ COST | -| Very expensive compared to datum
 
 
 ## Functional clustering 
+
+    
+
+### Subsystems Identified
+
+1.Intimating unit
+
+2.Sensing unit
+              
+3.Opening/closing unit
+
+4.Indicating unit
+
+## Interaction between subsystems
+
+|SUBSYSTEM 1| SUBSYSTEM 2| SUBSYSTEM 3| SUBSYSTEM 4|
+|---------|-----------------|-----------------|-----------------|
+|SPATIAL|        yes        |    yes              |    no                   |
+|DATA|          no    |      no             |   yes                 |
+|MATERIAL|         yes        |   no                |      no                |
+
+|SUBSYSTEM 2|SUBSYSTEM 1| SUBSYSTEM 2| SUBSYSTEM 3|
+|---------|-----------------|-----------------|-----------------|
+|SPATIAL|        yes        |     yes             |        no                |
+|DATA|        no      |   no                |    yes                |
+|MATERIAL|    yes             |    yes               |        no              |
+
+|SUBSYSTEM 3| SUBSYSTEM 1| SUBSYSTEM 3| SUBSYSTEM 4| 
+|---------|-----------------|-----------------|-----------------|
+|SPATIAL|     yes           |       yes           |       no                |
+|DATA|      no        |        no           |     yes               |
+|MATERIAL|    no             |   yes                |      no                |
+
+|SUBSYSTEM 4|SUBSYSTEM 1| SUBSYSTEM 2| SUBSYSTEM 3|
+|---------|-----------------|-----------------|-----------------|
+|SPATIAL|       no         |        no          |       no                |
+|DATA|       yes       |        yes           |        yes            |
+|MATERIAL|    no             |      no             |     no                 |
+
+
+
+
+
+
+
+
