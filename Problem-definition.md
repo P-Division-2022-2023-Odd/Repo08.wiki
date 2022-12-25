@@ -21,6 +21,7 @@ SL.NO | QUESTIONS | ANSWER | OBJECTIVE/FUNCTION/CONSTRAINT
 13 |ANY SPECIAL FEATURES TO ADD?|NOTIFY AFTER OPENING/CLOSING| FUNCTION
  14  |                            |SPECIAL WINDSHIELD SHOULD BE INSTALLED|FUNCTION                                  
 15 | BY WHAT TIME SHOULD THE MODEL BE READY?|3 MONTHS|CONSTRAINT
+16 |SHOULD THE MACHINE BE SAFE?| YES| OBJECTIVE
 
 ### 1.2 BASIC SURVEY AND REQUIREMENTS
 
@@ -42,9 +43,10 @@ SL.NO | Observation from Survey | Requirements
 02 | MACHINE SHOULD WORK FOR LONGER PERIOD|
 03 | MACHINE SHOULD BE BUDGET FRIENDLY|
 04 | MACHINE SHOULD BE USER FRIENDLY|
+05 | MACHINE SHOULD BE SAFE TO USE|
 
 ### PROBLEM DEFINITION 1.1
-Design a semi-automatic rain sensing window that can be used in houses and is easy to maintain, the machine should work for longer period, it should be easy to use. Model should be budget friendly.
+Design a semi-automatic rain sensing window that can be used in houses and is easy to maintain, the machine should work for longer period, it should be easy to use. Model should be budget friendly and safe to use.
 
 ### 1.4 IDENTIFY  THE CONSTRAINTS
 
