@@ -56,9 +56,10 @@ Sl.No | Constraints
 4 | MODEL SHOULD BE LIGHT WEIGHTED
 5 | WORK WITH POWER SUPPLY OF 12-20 VOLTS
 6 | WORK FOR YEARS
+7 | MODEL SHOULD BE READY WITHIN 3 MONTHS
 
 ### PROBLEM DEFINITION 1.2
-Design a semi automatic rain sensing window. It should work for a longer period of time and must be user friendly and should notify when the window is closing or opening. It should be able to work with power supply of 12-20volts and it should not exceed the dimensions of one cubic feet and must be light weighted and also it should be budget friendly.
+Design a semi automatic rain sensing window. It should work for a longer period of time and must be user friendly and should notify when the window is closing or opening. It should be able to work with power supply of 12-20volts and it should not exceed the dimensions of one cubic feet and must be light weighted and budget should be within 5000, also the model should be ready by three(3) months.
 
 ### 1.5 ESTABLISH FUNCTIONS
 
@@ -70,5 +71,5 @@ SL.NO | FUNCTIONS
 04 | INDICATION
 
 ### PROBLEM DEFINITION 1.3
-Design a semi automatic rain sensing window. It should work for a longer period of time and must be user friendly ,should notify when the window is closing or opening via beep. The sensor sense the rain and closing of the window takes place  also it should be budget friendly, window should be of the good quality so that it can resist for longer duration.
-The other electronic items should be waterproof so that there is no risk of short circuit.
+Design a semi automatic rain sensing window. It should work for a longer period of time and must be user friendly ,should notify when the window is closing or opening via beep. The sensor sense the rain and closing of the window takes place  also it should be budget friendly, window should be of the good quality so that it can resist for longer duration. The other electronic items should be waterproof so that there is no risk of short circuit.
+A special feature, wind shield should be installed so that the rain cannot hit the windows or damage the materials.
