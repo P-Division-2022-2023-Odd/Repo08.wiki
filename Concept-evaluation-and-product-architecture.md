@@ -41,6 +41,12 @@ EASE TO USE | 0| As easy as datum
 USE OF STANDARD PARTS | + | Parts are replaceable
 COST | -| Very expensive compared to datum
 
+## Selected design
+
+## Functional clustering 
+
+![Function clustering](https://user-images.githubusercontent.com/119474058/209125922-1eb1d604-ba66-4dba-9ed6-6d6d5fb03537.png)
+
 
 
 
