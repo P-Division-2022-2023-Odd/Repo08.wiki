@@ -14,7 +14,7 @@ TOTAL |   | 9 | -35 | -12 | 0
 <body>
 <!--StartFragment-->
 
-## JUSTIFICATION OF DESIGN 1 WITH RESPECT TO DATUM
+## Justification of design 01 with respect to datum
 
 OBJECTIVES | SCORE GIVEN WITH DATUM REFERENCE | JUSTIFICATION
 -- | -- | --
@@ -23,7 +23,7 @@ EASE TO USE | 0| The model is easy to use as datum
 USE OF STANDARD PARTS | + | All parts are replaceable
 COST | 0| The model costs same as compared to datum
 
-## JUSTIFICATION OF DESIGN 2 WITH RESPECT TO DATUM
+## Justification of design 2 with respect to datum
 
 OBJECTIVES | SCORE GIVEN WITH DATUM REFERENCE | JUSTIFICATION
 -- | -- | --
@@ -32,7 +32,7 @@ EASE TO USE | -| Very difficult to operate
 USE OF STANDARD PARTS | + | All the materials can be replaced
 COST | +| Compared to datum, its less expensive
 
-## JUSTIFICATION OF DESIGN 3 WITH RESPECT TO DATUM
+## Justification of design 3 with respect to datum
 
 OBJECTIVES | SCORE GIVEN WITH DATUM REFERENCE | JUSTIFICATION
 -- | -- | --
