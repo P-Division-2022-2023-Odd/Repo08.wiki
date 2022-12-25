@@ -4,7 +4,6 @@ fixed in outside of the window and circuit is connected to the rack and pinion s
 window. During the rain, sensor sense the rain and it send the signal to the circuit then the motor runs and the window starts to
 close after the rain stops automatically the window gets open. At the time of running we can control the working of window
 (opening and closing) through switch. The main advantage of this product is no need of man power to run.
-### KEYWORDS: Rack and pinion, Rain sensor, Motor, etc.,
 
 ## Introduction
 
@@ -56,6 +55,9 @@ Due to this the setup which is connected with this rack will move in horizontal 
 create the linear motion in the rack and pinion setup. The movement of the setup is generally measured in
 degrees in automobiles.
 
+![image](https://user-images.githubusercontent.com/119474058/209473980-aef9208e-6249-4d35-b197-83acbb073b33.png)
+
+
 
 
 ###  Rain Sensor:
@@ -93,7 +95,8 @@ This circuit is designed with two lines are tracked with very short distance. Wh
 circuit, the track may become short circuit. It gives the corresponding signal to related circuit in order to find the
 rain fall.
 
-![Screenshot (22)](https://user-images.githubusercontent.com/119474058/209473324-c36652fd-ddbd-46f7-842c-1d6d7da8d9cf.png)
+![image](https://user-images.githubusercontent.com/119474058/209473939-e07fd6f4-aaaa-46ed-acd1-11f1a53e7e4b.png)
+
 
 
 It is an Electro-mechanical device that converts electrical energy to mechanical energy. The mechanical
@@ -111,6 +114,9 @@ Due to this force it creates a turning moment to the coils and influences a torq
 the cuurent carrying wire is bent into a loop which are at right angles to the magnetic field will experience
 forces in opposite directions. Practical motors have several loops on an armature to provide a more uniform
 torque and the magnetic field is produced by an electromagnet arrangement called the field coils.
+ 
+![image](https://user-images.githubusercontent.com/119474058/209473851-fc826baa-954d-4cbe-9b4b-5c807d81027c.png)
+
 
  ## Advantages And Disadvantages:
 Based on available information of automatic window opening and closing different advantages and
