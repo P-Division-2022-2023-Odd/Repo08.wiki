@@ -56,8 +56,6 @@ Due to this the setup which is connected with this rack will move in horizontal 
 create the linear motion in the rack and pinion setup. The movement of the setup is generally measured in
 degrees in automobiles.
 
-![Screenshot (20)](https://user-images.githubusercontent.com/119474058/209473192-befe2440-0eda-46b6-b2f6-8a1746f2e767.png)
-
 
 
 ###  Rain Sensor:
@@ -94,6 +92,9 @@ liters per square meter (1 liter/m² = 1 mm).
 This circuit is designed with two lines are tracked with very short distance. When rain drops falls on this
 circuit, the track may become short circuit. It gives the corresponding signal to related circuit in order to find the
 rain fall.
+
+![Screenshot (22)](https://user-images.githubusercontent.com/119474058/209473324-c36652fd-ddbd-46f7-842c-1d6d7da8d9cf.png)
+
 
 It is an Electro-mechanical device that converts electrical energy to mechanical energy. The mechanical
 energy which is produced can be used to,
