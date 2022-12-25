@@ -55,6 +55,11 @@ While working the Steering column turns the pinion gear. Pinion moves the rack w
 Due to this the setup which is connected with this rack will move in horizontal direction to the rack, it will
 create the linear motion in the rack and pinion setup. The movement of the setup is generally measured in
 degrees in automobiles.
+
+![Screenshot (20)](https://user-images.githubusercontent.com/119474058/209473192-befe2440-0eda-46b6-b2f6-8a1746f2e767.png)
+
+
+
 ###  Rain Sensor:
 Rain is a form of precipitation which forms when separate drops of rain fall to the Earth's surface from
 clouds. Not all rain reaches the surface, however; some evaporates while falling through dry air. When none of
