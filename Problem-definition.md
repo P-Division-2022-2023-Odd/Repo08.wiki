@@ -22,7 +22,7 @@ SL.NO | QUESTIONS | ANSWER | OBJECTIVE/FUNCTION/CONSTRAINT
  14  |                            |SPECIAL WINDSHIELD SHOULD BE INSTALLED|FUNCTION                                  
 15 | BY WHAT TIME SHOULD THE MODEL BE READY?|3 MONTHS|CONSTRAINT
 16 |SHOULD THE MACHINE BE SAFE?| YES| OBJECTIVE
-17|THE PARTS USED IN MODEL SHOULD BE REPLACABEL? | YES| CONSTRAINT 
+17|THE PARTS USED IN MODEL SHOULD BE REPLACABLE? | YES| CONSTRAINT 
 
 ### 1.2 BASIC SURVEY AND REQUIREMENTS
 
@@ -45,9 +45,10 @@ SL.NO | Observation from Survey | Requirements
 03 | MACHINE SHOULD BE BUDGET FRIENDLY|
 04 | MACHINE SHOULD BE USER FRIENDLY|
 05 | MACHINE SHOULD BE SAFE TO USE|
+ 06| MACHINE PARTS SHOULD BE REPLACABLE|
 
 ### PROBLEM DEFINITION 1.1
-Design a semi-automatic rain sensing window that can be used in houses and is easy to maintain, the machine should work for longer period, it should be easy to use. Model should be budget friendly and safe to use.
+Design a semi-automatic rain sensing window that can be used in houses and is easy to maintain, the machine should work for longer period, it should be easy to use. Model should be budget friendly and safe to use and the parts of the machine should be replaceable.
 
 ### 1.4 IDENTIFY  THE CONSTRAINTS
 
