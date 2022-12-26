@@ -1,14 +1,14 @@
 # Pugh Chart
 
-DESIGN OBJECTIVES | WEIGHTS | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4
--- | -- | -- | -- | -- | --
-SAFETY | 08 | -| - | - | datum
-USER FRIENDLY | 09 | 0 | - | + | datum
-USE OF STANDARD PARTS | 07 | + | - | - | datum
-COST | 06 | - | - | - | datum
-SCORE(+) |   | 15 | 0 | 9 | 0
-SCORE(-) |   | -6 | -35 | -21| 0
-TOTAL |   | 9 | -35 | -12 | 0
+DESIGN OBJECTIVES | WEIGHTS | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 | DESIGN 5
+-- | -- | -- | -- | -- | -- | --
+SAFETY | 08 | -| - | +| datum |0
+USER FRIENDLY | 09 | 0 | - | + | datum |+
+USE OF STANDARD PARTS | 07 | - | + | - | datum |0
+COST | 06 | +| - | - | datum |+
+SCORE(+) |   | 6 | 7| 17 | 0|15
+SCORE(-) |   | -15 | -23| -13| 0 |0
+TOTAL |   | -9 | -16| 4 | 0 |15
 
 <html>
 <body>
