@@ -14,7 +14,7 @@
 ![j sketch](https://user-images.githubusercontent.com/119474058/209494368-d1b97727-bfe8-4ae5-96b0-cf197996ed57.jpg)
 
 ## Concept 2
-![WhatsApp Image 2022-12-26](https://user-images.githubusercontent.com/119474058/209494620-502b8230-d050-4ea3-b720-2a67f3536c03.jpg)
+
 
 
 ## Concept 3
