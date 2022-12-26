@@ -11,7 +11,10 @@
 #GENERATED CONCEPTS
 
 ## Concept 1
+![j sketch](https://user-images.githubusercontent.com/119474058/209494368-d1b97727-bfe8-4ae5-96b0-cf197996ed57.jpg)
+
 ## Concept 2
+
 ## Concept 3
 
 ![sketch 3](https://user-images.githubusercontent.com/119474058/209479667-83bd4b2d-2fcd-43bc-8590-4c0cdefc9960.jpg)
