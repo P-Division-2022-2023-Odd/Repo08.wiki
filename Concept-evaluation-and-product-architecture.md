@@ -41,6 +41,16 @@ EASE TO USE | 0| As easy as datum
 USE OF STANDARD PARTS | + | Parts are replaceable
 COST | -| Very expensive compared to datum
 
+## Justification of design 5 with respect to datum
+
+OBJECTIVES | SCORE GIVEN WITH DATUM REFERENCE | JUSTIFICATION
+-- | -- | --
+SAFETY | 0|  datum
+EASE TO USE | 0| As easy as datum
+USE OF STANDARD PARTS | + | Parts are replaceable
+COST | -| Very expensive compared to datum
+
+
 ## Selected design
 
 
