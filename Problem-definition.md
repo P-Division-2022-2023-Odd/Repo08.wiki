@@ -75,5 +75,4 @@ SL.NO | FUNCTIONS
 04 | INDICATION
 
 ### PROBLEM DEFINITION 1.3
-Design a semi automatic rain sensing window. It should work for a longer period of time and must be user friendly ,should notify when the window is closing or opening via beep. The sensor sense the rain and closing of the window takes place  also it should be budget friendly, window should be of the good quality so that it can resist for longer duration. The other electronic items should be waterproof so that there is no risk of short circuit.
-A special feature, wind shield should be installed so that the rain cannot hit the windows or damage the materials.
+Design a semi automatic rain sensing window. It should work for a longer period of time and must be user friendly ,should intimate when the window is closing or opening via beep. The sensor sense the rain and closing of the window takes place  also it should be budget friendly. A special feature, wind shield should be installed so that the rain cannot hit the windows or damage the materials.
