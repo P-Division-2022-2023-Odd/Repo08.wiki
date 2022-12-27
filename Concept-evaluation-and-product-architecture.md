@@ -32,7 +32,7 @@ TOTAL |   | -9 | -16| 4 | 0 |15
 OBJECTIVES | SCORE GIVEN WITH DATUM REFERENCE | JUSTIFICATION
 -- | -- | --
 SAFETY | - | There is high chance of detaching wheels from the track
-EASE TO USE | 0| The model is easy to use as datum
+USER FRIENDLY | 0| The model is easy to use as datum
 USE OF STANDARD PARTS | + | All parts are replaceable
 COST | 0| The model costs same as compared to datum
 
@@ -41,7 +41,7 @@ COST | 0| The model costs same as compared to datum
 OBJECTIVES | SCORE GIVEN WITH DATUM REFERENCE | JUSTIFICATION
 -- | -- | --
 SAFETY | - | There is high risk of breaking of window
-EASE TO USE | -| Very difficult to operate 
+USER FRIENDLY | -| Very difficult to operate 
 USE OF STANDARD PARTS | + | All the materials can be replaced
 COST | +| Compared to datum, its less expensive
 
@@ -50,7 +50,7 @@ COST | +| Compared to datum, its less expensive
 OBJECTIVES | SCORE GIVEN WITH DATUM REFERENCE | JUSTIFICATION
 -- | -- | --
 SAFETY | 0| As safety as datum
-EASE TO USE | 0| As easy as datum
+USER FRIENDLY | 0| As easy as datum
 USE OF STANDARD PARTS | + | Parts are replaceable
 COST | -| Very expensive compared to datum
 
@@ -59,7 +59,7 @@ COST | -| Very expensive compared to datum
 OBJECTIVES | SCORE GIVEN WITH DATUM REFERENCE | JUSTIFICATION
 -- | -- | --
 SAFETY | 0|  datum
-EASE TO USE | 0| As easy as datum
+USER FRIENDLY| 0| As easy as datum
 USE OF STANDARD PARTS | + | Parts are replaceable
 COST | -| Very expensive compared to datum
 
