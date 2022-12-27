@@ -80,17 +80,19 @@ COST | -| Very expensive compared to datum
 
 ### Subsystems Identified
 
-1.Intimating unit
+1.Sensing unit
 
-2.Sensing unit
+2.Intimating unit
               
-3.Opening/closing unit
+3.closing unit
 
-4.Indicating unit
+4.Opening unit
+
+5. Indicating unit
 
 ## Interaction between subsystems
 
-|SUBSYSTEM 1| SUBSYSTEM 2| SUBSYSTEM 3| SUBSYSTEM 4|
+|SUBSYSTEM 1| SUBSYSTEM 2| SUBSYSTEM 3| SUBSYSTEM 4| 
 |---------|-----------------|-----------------|-----------------|
 |SPATIAL|        yes        |    yes              |    no                   |
 |DATA|          no    |      no             |   yes                 |
