@@ -60,7 +60,9 @@ COST | -| Very expensive compared to datum
 
 ## Functional clustering 
 
-    
+ 
+![Function clustering](https://user-images.githubusercontent.com/119474058/209624509-edc241c6-4e97-4242-8fdf-880e95404183.png)
+   
 
 ### Subsystems Identified
 
