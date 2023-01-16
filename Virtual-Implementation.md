@@ -1,13 +1,17 @@
-# SENSING UNIT
+# Sensing unit
 
 ![Screenshot (12)](https://user-images.githubusercontent.com/119433421/212587987-3dc28f1c-5862-4b6a-a61e-d66592a70815.png)
 
 ![Circuit diagram](https://user-images.githubusercontent.com/119433421/212588057-b1e1bba5-5b54-46e4-8523-c38c4e24edbc.png)
 
-# INTIMATING UNIT
+# Intimating unit
 
 ![flow chart](https://user-images.githubusercontent.com/119474058/212589628-06342a65-91c8-4f86-a429-2253df79269e.png)
 
-# CLOSING UNIT
+# Closing unit
 
 ![Screenshot (13)](https://user-images.githubusercontent.com/119433421/212590016-98978d0e-550a-4eda-a3dd-a71c3b48fe3e.png)
+
+# Indicating unit
+
+
