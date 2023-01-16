@@ -7,3 +7,7 @@
 # INTIMATING UNIT
 
 ![flow chart](https://user-images.githubusercontent.com/119474058/212589628-06342a65-91c8-4f86-a429-2253df79269e.png)
+
+# CLOSING UNIT
+
+![Screenshot (13)](https://user-images.githubusercontent.com/119433421/212590016-98978d0e-550a-4eda-a3dd-a71c3b48fe3e.png)
