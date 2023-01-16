@@ -5,3 +5,5 @@
 ![Circuit diagram](https://user-images.githubusercontent.com/119433421/212588057-b1e1bba5-5b54-46e4-8523-c38c4e24edbc.png)
 
 # INTIMATING UNIT
+
+![flow chart](https://user-images.githubusercontent.com/119474058/212589628-06342a65-91c8-4f86-a429-2253df79269e.png)
