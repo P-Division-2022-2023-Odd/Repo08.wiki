@@ -24,8 +24,9 @@
 
 # Bill of materials
 
-![Screenshot (38)](https://user-images.githubusercontent.com/119474058/212596541-c226cc81-9c0d-4030-a3a0-f8e2b0c824de.png)
 
+
+![Screenshot (47)](https://user-images.githubusercontent.com/119474058/213005128-e93a6f8c-913f-418f-bcb4-772af04f8ff0.png)
 
 
 
