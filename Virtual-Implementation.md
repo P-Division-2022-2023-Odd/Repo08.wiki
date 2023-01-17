@@ -7,6 +7,9 @@
 # Intimating unit
 
 ![flow chart](https://user-images.githubusercontent.com/119474058/212589628-06342a65-91c8-4f86-a429-2253df79269e.png)
+![Circuit diagram](https://user-images.githubusercontent.com/119433421/212588057-b1e1bba5-5b54-46e4-8523-c38c4e24edbc.png)
+
+
 
 # Closing unit
 
@@ -15,6 +18,9 @@
 # Indicating unit
 
 ![Screenshot (36)](https://user-images.githubusercontent.com/119474058/212590463-aad31cfb-1381-4152-bfc1-0a787db86cd2.png)
+![Circuit diagram](https://user-images.githubusercontent.com/119433421/212588057-b1e1bba5-5b54-46e4-8523-c38c4e24edbc.png)
+
+
 
 # Bill of materials
 
