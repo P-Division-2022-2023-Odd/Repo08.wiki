@@ -34,23 +34,17 @@
 
 # 3D model
 
-![Screenshot (51)](https://user-images.githubusercontent.com/119474058/215814448-877e3a03-8dec-421d-a940-1578cef101ae.png)
+## Rack
 
-![Screenshot (52)](https://user-images.githubusercontent.com/119474058/215814880-37205f82-6ce2-4551-a764-acbcd3a2180f.png)
+![Screenshot (56)](https://user-images.githubusercontent.com/119474058/215952499-81ec1fd7-617a-48ad-92bd-8353a5098a1e.png)
 
+## Pinion
 
-# Window
+![Screenshot (57)](https://user-images.githubusercontent.com/119474058/215952884-55fadb90-da92-466a-9d07-e3cdcc038642.png)
 
-![Screenshot (55)](https://user-images.githubusercontent.com/119474058/215820233-98415437-b7c4-46c2-85b5-cc587672376f.png)
+## DC motor
 
-# Rack and pinion
-
-![Screenshot (54)](https://user-images.githubusercontent.com/119474058/215820395-5a72b6ae-c54a-4237-9e76-e0aee13ac5bb.png)
-
-# DC motor
-
-![Screenshot (53)](https://user-images.githubusercontent.com/119474058/215820554-a6d62e74-af7c-4758-aa97-38cbab6511f3.png)
-
+![Screenshot (58)](https://user-images.githubusercontent.com/119474058/215953176-6ffcd8ab-ef93-4678-bac5-784a396d5d11.png)
 
 
 
