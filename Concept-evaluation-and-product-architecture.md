@@ -84,11 +84,9 @@ COST | +| less expensive compared to datum
 
 2.Intimating unit
               
-3.closing unit
-
-4.Opening unit
-
-5. Indicating unit
+3.Closing unit
+  .Opening unit
+4. Indicating unit
 
 ## Interaction between subsystems
 
