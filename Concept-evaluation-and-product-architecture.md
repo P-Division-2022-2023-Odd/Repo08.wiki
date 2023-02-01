@@ -94,7 +94,7 @@ COST | +| less expensive compared to datum
 
 |Sensing unit|Intimating unit|Opening/closing unit|Indicating unit| 
 |---------|-----------------|-----------------|-----------------|
-|SPATIAL|        yes        |    yes              |    no                   |
+|SPATIAL|        yes        |    yes              |    yes                 |
 |DATA|          no    |      no             |   yes                 |
 |MATERIAL|         yes        |   no                |      no                |
 
