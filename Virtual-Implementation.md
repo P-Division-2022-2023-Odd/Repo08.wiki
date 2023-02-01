@@ -2,19 +2,22 @@
 
 ![Screenshot (46)](https://user-images.githubusercontent.com/119474058/212943190-85328243-6606-4f28-a48a-5ed254a4694b.png)
 ![Screenshot (44)](https://user-images.githubusercontent.com/119474058/212943487-2253a729-6369-40fc-a7af-061746dbb817.png)
-![Screenshot (61)](https://user-images.githubusercontent.com/119474058/215955566-86a79453-fc49-446c-af04-0bc3ab1f367b.png)
+![WhatsApp Image 2023-02-01 at 10 51 13](https://user-images.githubusercontent.com/119474058/215958696-b6401c86-4db2-43df-ac9f-794d4cf6f936.jpg)
+
 
 # Intimating unit
 
 ![flow chart](https://user-images.githubusercontent.com/119474058/212589628-06342a65-91c8-4f86-a429-2253df79269e.png)
-![Screenshot (62)](https://user-images.githubusercontent.com/119474058/215955866-33f19588-773c-4a9d-897b-e72e85896a3b.png)
+![WhatsApp Image 2023-02-01 at 10 52 45](https://user-images.githubusercontent.com/119474058/215958861-75a313c7-c616-4f13-ac4f-2db0b21a7ed8.jpg)
+
 
 
 
 # Closing unit
 
 ![Screenshot (13)](https://user-images.githubusercontent.com/119433421/212590016-98978d0e-550a-4eda-a3dd-a71c3b48fe3e.png)
-![Screenshot (61)](https://user-images.githubusercontent.com/119474058/215955566-86a79453-fc49-446c-af04-0bc3ab1f367b.png)
+![WhatsApp Image 2023-02-01 at 10 51 13](https://user-images.githubusercontent.com/119474058/215958726-a043e68b-9f6f-4a24-8dda-a6f8e264bba4.jpg)
+
 
 
 
@@ -22,7 +25,8 @@
 # Indicating unit
 
 ![Screenshot (36)](https://user-images.githubusercontent.com/119474058/212590463-aad31cfb-1381-4152-bfc1-0a787db86cd2.png)
-![Screenshot (62)](https://user-images.githubusercontent.com/119474058/215956061-3c9a06e8-9ce1-4921-9a68-a7ccb0524c15.png)
+![WhatsApp Image 2023-02-01 at 10 52 45](https://user-images.githubusercontent.com/119474058/215958833-d73cbfd6-03a9-47ca-af68-4140c6340240.jpg)
+
 
 
 
