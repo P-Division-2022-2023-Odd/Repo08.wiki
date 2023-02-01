@@ -52,9 +52,7 @@
 
 ## Window Frame
 
-![Screenshot (55)](https://user-images.githubusercontent.com/119474058/215954852-9e234989-2bfe-4854-a85d-2df52029fe67.png)
-
-
+![Screenshot (55)](https://user-images.githubusercontent.com/119474058/215954994-9fbb3202-eb20-4a1c-9a13-6768040bee97.png)
 
 
 
