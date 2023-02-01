@@ -50,6 +50,11 @@
 
 ![Screenshot (59)](https://user-images.githubusercontent.com/119474058/215954147-387c9244-8a83-402f-b728-bf733d3aacb2.png)
 
+## Window Frame
+
+![Screenshot (55)](https://user-images.githubusercontent.com/119474058/215954852-9e234989-2bfe-4854-a85d-2df52029fe67.png)
+
+
 
 
 
