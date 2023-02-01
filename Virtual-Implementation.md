@@ -46,6 +46,12 @@
 
 ![Screenshot (58)](https://user-images.githubusercontent.com/119474058/215953176-6ffcd8ab-ef93-4678-bac5-784a396d5d11.png)
 
+## Buzzer
+
+![Screenshot (59)](https://user-images.githubusercontent.com/119474058/215954147-387c9244-8a83-402f-b728-bf733d3aacb2.png)
+
+
+
 
 
 
