@@ -67,7 +67,7 @@ COST | +| less expensive compared to datum
 ## Selected design
 
 ![sketch 4 2](https://user-images.githubusercontent.com/119474058/209624415-239da11b-6ee8-489f-849a-12996ebc835a.jpg)
-![sketch 4](https://user-images.githubusercontent.com/119474058/209624438-4675fd66-0115-4685-a156-be742e00a9a3.jpg)
+
 
 
 
