@@ -2,24 +2,28 @@
 
 ![Screenshot (46)](https://user-images.githubusercontent.com/119474058/212943190-85328243-6606-4f28-a48a-5ed254a4694b.png)
 ![Screenshot (44)](https://user-images.githubusercontent.com/119474058/212943487-2253a729-6369-40fc-a7af-061746dbb817.png)
-![Screenshot (43)](https://user-images.githubusercontent.com/119474058/212941091-b0014fea-8b0d-4d30-bdbe-2effbea3b659.png)
+![Screenshot (61)](https://user-images.githubusercontent.com/119474058/215955566-86a79453-fc49-446c-af04-0bc3ab1f367b.png)
 
 # Intimating unit
 
 ![flow chart](https://user-images.githubusercontent.com/119474058/212589628-06342a65-91c8-4f86-a429-2253df79269e.png)
-![Circuit diagram](https://user-images.githubusercontent.com/119433421/212588057-b1e1bba5-5b54-46e4-8523-c38c4e24edbc.png)
+![Screenshot (62)](https://user-images.githubusercontent.com/119474058/215955866-33f19588-773c-4a9d-897b-e72e85896a3b.png)
 
 
 
 # Closing unit
 
 ![Screenshot (13)](https://user-images.githubusercontent.com/119433421/212590016-98978d0e-550a-4eda-a3dd-a71c3b48fe3e.png)
-![Circuit diagram](https://user-images.githubusercontent.com/119433421/212588057-b1e1bba5-5b54-46e4-8523-c38c4e24edbc.png)
+![Screenshot (61)](https://user-images.githubusercontent.com/119474058/215955566-86a79453-fc49-446c-af04-0bc3ab1f367b.png)
+
+
+
 
 # Indicating unit
 
 ![Screenshot (36)](https://user-images.githubusercontent.com/119474058/212590463-aad31cfb-1381-4152-bfc1-0a787db86cd2.png)
-![Circuit diagram](https://user-images.githubusercontent.com/119433421/212588057-b1e1bba5-5b54-46e4-8523-c38c4e24edbc.png)
+![Screenshot (62)](https://user-images.githubusercontent.com/119474058/215956061-3c9a06e8-9ce1-4921-9a68-a7ccb0524c15.png)
+
 
 
 
