@@ -14,6 +14,7 @@
 # Closing unit
 
 ![Screenshot (13)](https://user-images.githubusercontent.com/119433421/212590016-98978d0e-550a-4eda-a3dd-a71c3b48fe3e.png)
+![Circuit diagram](https://user-images.githubusercontent.com/119433421/212588057-b1e1bba5-5b54-46e4-8523-c38c4e24edbc.png)
 
 # Indicating unit
 
