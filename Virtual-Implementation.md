@@ -73,6 +73,12 @@
 
 
 # Integrated model
+
+## Front view
+![WhatsApp Image 2023-02-01 at 10 49 01](https://user-images.githubusercontent.com/119474058/215958009-a38a2199-8e0a-49c8-8636-75744db430ee.jpg)
+
+
+
 ## Side view
 ![WhatsApp Image 2023-02-01 at 10 40 21](https://user-images.githubusercontent.com/119474058/215957149-7a6ff1a4-16ca-4c19-b205-1de31d3c0737.jpg)
 
