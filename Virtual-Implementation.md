@@ -63,14 +63,21 @@
 ![Screenshot (60)](https://user-images.githubusercontent.com/119474058/215955179-958b5ac0-e5b7-4c2e-b391-4d9ea7b1791b.png)
 
 ## Protective shield
+![WhatsApp Image 2023-02-01 at 10 43 26](https://user-images.githubusercontent.com/119474058/215957350-31b72b63-e849-485c-a7e5-97e13f959590.jpg)
 
+
+## Servo motor
+
+![Screenshot (63)](https://user-images.githubusercontent.com/119474058/215957081-2c80dfc9-014b-4cda-aa81-65aba1a881c1.png)
 
 
 
 # Integrated model
+## Side view
+![WhatsApp Image 2023-02-01 at 10 40 21](https://user-images.githubusercontent.com/119474058/215957149-7a6ff1a4-16ca-4c19-b205-1de31d3c0737.jpg)
 
-
-
+## Bottom view
+![WhatsApp Image 2023-02-01 at 10 40 35](https://user-images.githubusercontent.com/119474058/215957301-c3201566-91b6-4a95-bb5b-e3e42676b699.jpg)
 
 
 
